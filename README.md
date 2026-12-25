@@ -1,4 +1,4 @@
-# Grand Sud, voyages dans le désert algérien
+# Grande Sud, voyages dans le désert algérien
 
 Site vitrine statique : `index.html` et le dossier `images/`. Aucun outil à installer.
 
